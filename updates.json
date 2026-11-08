@@ -1,0 +1,10 @@
+{
+  "updates": [
+    {
+      "version": "v1.0",
+      "versionCode": 1,
+      "zipUrl": "https://github.com/Xposed-Modules-Repo/io.github.ghsssss.ithomeadkill/releases/download/v1.0/ITHomeAdKill-v1.0.apk",
+      "changelog": "初始版本：隐藏信息流广告卡/置顶卡/事件日历/WebView推广卡"
+    }
+  ]
+}
