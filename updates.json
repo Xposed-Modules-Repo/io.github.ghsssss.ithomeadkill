@@ -9,8 +9,8 @@
     {
       "version": "v1.1",
       "versionCode": 10100,
-      "zipUrl": "https://github.com/Xposed-Modules-Repo/io.github.ghsssss.ithomeadkill/releases/download/v1.1/ITHomeAdKill-v1.1.apk",
-      "changelog": "CI 构建 3de1b2f5e1fe7e152501ce48af7455e43ae32379"
+      "zipUrl": "https://github.com/Xposed-Modules-Repo/io.github.ghsssss.ithomeadkill/releases/download/10100-1.1/ITHomeAdKill-v1.1.apk",
+      "changelog": "- refactor: migrate module to libxposed API 102\n- feat: add Miuix settings and home/article controls\n- README 添加免责声明\n- release.ps1 路径迁移至 Documents\n- 新增一键发布脚本 release.ps1\n- 修正 LSPosed 模块描述与实际功能一致\n- 包名改为 io.github.ghsssss.ithomeadkill（满足 LSPosed 模块仓库收录要求）\n- 新增二次元风格应用图标（猫耳少女挡广告弹窗）\n- README 精简：删除细节说明段落\n- README 更新：移除已删除的 SDK 封锁方案描述，与视图级拦截实现一致"
     }
   ]
 }
