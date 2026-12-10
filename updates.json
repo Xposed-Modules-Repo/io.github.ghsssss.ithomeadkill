@@ -17,6 +17,12 @@
       "versionCode": 10200,
       "zipUrl": "https://github.com/Xposed-Modules-Repo/io.github.ghsssss.ithomeadkill/releases/download/10200-1.2/ITHomeAdKill-v1.2.apk",
       "changelog": "- [verified] feat: 新增佣金广告屏蔽、评论层级与模块快捷入口\n- docs: 删除 DEVELOPING.md 并清理 README 引用\n- chore: 删除本地手工发布脚本，发版统一走 tag + CI"
+    },
+    {
+      "version": "v1.3",
+      "versionCode": 10300,
+      "zipUrl": "https://github.com/Xposed-Modules-Repo/io.github.ghsssss.ithomeadkill/releases/download/10300-1.3/ITHomeAdKill-v1.3.apk",
+      "changelog": "- fix: filter IT Home red packet feed ad"
     }
   ]
 }
